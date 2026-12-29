@@ -6,6 +6,11 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 
+homepage = "https://github.com/SuperInstance/ternary-envelope"
+documentation = "https://docs.rs/ternary-envelope"
+readme = "README.md"
+keywords = ["ternary", "envelope", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [lib]
 name = "ternary_envelope"
 
